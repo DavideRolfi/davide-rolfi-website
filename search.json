@@ -56,13 +56,6 @@
     "text": "Conferences · Seminars · Posters\nSelected presentations of my research at academic conferences, colloquia, seminars, and poster sessions."
   },
   {
-    "objectID": "presentations.html#upcoming-presentations",
-    "href": "presentations.html#upcoming-presentations",
-    "title": "Presentations",
-    "section": "Upcoming Presentations",
-    "text": "Upcoming Presentations\n\n\nDec 2026\n\n\nOptimal Sustainable Retirement Investing: Continuous-Time Portfolio Choice for Individual Retirement Plans with ESG Preferences\n\n34th Colloquium on Pensions and Retirement Research\n\n\n\n\n\nJan 2027\n\n\nOptimal Sustainable Retirement Investing: Continuous-Time Portfolio Choice for Individual Retirement Plans with ESG Preferences\n\n2nd ASTIN Bulletin Conference"
-  },
-  {
     "objectID": "presentations.html#conference-presentations",
     "href": "presentations.html#conference-presentations",
     "title": "Presentations",
@@ -102,14 +95,14 @@
     "href": "research.html#current-paper",
     "title": "Research",
     "section": "Work in Progress Papers",
-    "text": "Work in Progress Papers\n\nOptimal Sustainable Retirement Investing: Continuous-Time Portfolio Choice for Individual Retirement Plans with ESG Preferences\n\nwith Steven Haberman and Iqbal Owadally\n\nThis paper studies sustainable portfolio choice in an individual retirement plan during the accumulation phase. We develop a continuous-time model in which contributions are linked to labour income and investors balance terminal retirement wealth against a penalty for falling short of a chosen ESG benchmark. The optimal portfolio decomposes into the standard Merton allocation and an ESG adjustment, making the trade-off between financial performance and sustainability explicit and quantifiable.\n\nDraft available upon request.\n\n\n\nEndogenous Pension Accumulation in a Life-Cycle Model with Labor-Linked Contributions\n\nwith Andrea Buffoli\n\nThis paper studies how labour-market inequality accumulates over the life cycle and translates into pension inequality at retirement. We develop a continuous-time life-cycle model in which individuals jointly choose consumption, labour supply, portfolio allocation, and retirement timing while facing stochastic wages, financial market risk, mortality risk, and pension accumulation. The framework embeds gender-specific labour-market profiles to study how wages, working hours, career interruptions, portfolio choices, and survival prospects affect retirement incentives and pension adequacy."
+    "text": "Work in Progress Papers\n\nOptimal retirement portfolio choice in continuous time with ESG\npreferences\n\nSteven Haberman and Iqbal Owadally\n\nThis paper studies sustainable portfolio choice in an individual retirement plan during the accumulation phase. We develop a continuous-time model in which contributions are linked to labour income and investors balance terminal retirement wealth against a penalty for falling short of a chosen ESG benchmark. The optimal portfolio decomposes into the standard Merton allocation and an ESG adjustment, making the trade-off between financial performance and sustainability explicit and quantifiable.\n\nDraft available upon request.\n\n\n\nEndogenous Pension Accumulation in a Life-Cycle Model with Labor-Linked Contributions\n\nwith Andrea Buffoli\n\nThis paper studies how labour-market inequality accumulates over the life cycle and translates into pension inequality at retirement. We develop a continuous-time life-cycle model in which individuals jointly choose consumption, labour supply, portfolio allocation, and retirement timing while facing stochastic wages, financial market risk, mortality risk, and pension accumulation. The framework embeds gender-specific labour-market profiles to study how wages, working hours, career interruptions, portfolio choices, and survival prospects affect retirement incentives and pension adequacy."
   },
   {
     "objectID": "research.html#other-projects",
     "href": "research.html#other-projects",
     "title": "Research",
     "section": "Other Projects",
-    "text": "Other Projects\n\nHow Should Sustainability Audits Be Designed? A Stochastic Control Model of Greenwashing.\n\n\nFrom Theory to Measurement: An NLP Framework for Detecting Greenwashing in Sustainability Reports"
+    "text": "Other Projects\n\nOptimal Greenwashing Enforcement in Continuous Time.\n\n\nFrom Theory to Measurement: An NLP Framework for Detecting Greenwashing in Sustainability Reports"
   },
   {
     "objectID": "research.html#research-agenda",
